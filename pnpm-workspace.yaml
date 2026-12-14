@@ -2,11 +2,13 @@ ignoredBuiltDependencies:
   - sharp
   - unrs-resolver
 
-# Two build-time tools pin old copies of packages with known advisories.
-# Neither runs on the live site; these move them to the fixed versions so
+# Three build-time tools pin old copies of packages with known advisories.
+# None of them runs on the live site; these move them to the fixed versions so
 # `pnpm audit` is clean. Remove an entry when its parent package catches up.
 overrides:
   # drizzle-kit's bundled loader (GHSA-67mh-4wv8-2f99, dev server only)
   "@esbuild-kit/core-utils>esbuild": "^0.25.0"
   # ESLint's TypeScript parser (GHSA-g3hv-75wg-m249)
   "@typescript-eslint/typescript-estree>minimatch": "^11.0.1"
+  # Prisma CLI config loader, exact pin in @prisma/config 7.10.1 (GHSA-7589-6fvf-x4pw)
+  "@prisma/config>effect": "^3.22.1"
