@@ -12,3 +12,7 @@ overrides:
   "@typescript-eslint/typescript-estree>minimatch": "^11.0.1"
   # Prisma CLI config loader, exact pin in @prisma/config 7.10.1 (GHSA-7589-6fvf-x4pw)
   "@prisma/config>effect": "^3.22.1"
+  # Vitest's dev server, only in unit tests (GHSA-p4f5-76q4-ffq7)
+  "vite": "^8.3.7"
+  # An optional peer of Better Auth and Drizzle; the app uses Postgres (GHSA-f763-mv98-7rv9)
+  "mysql2": "^3.25.0"
